@@ -1,0 +1,3 @@
+document.getElementById('year').textContent=new Date().getFullYear();
+function answer(button,correct){const buttons=document.querySelectorAll('#answers button');buttons.forEach(b=>b.disabled=true);button.classList.add(correct?'correct':'wrong');const f=document.getElementById('feedback');if(correct){f.textContent='Correct. Hand hygiene is a key infection-prevention measure before patient contact.';f.style.color='#12845f';}else{f.textContent='Not quite. The best answer is B: perform hand hygiene before patient contact.';f.style.color='#b44b4b';}}
+function resetQuiz(){document.querySelectorAll('#answers button').forEach(b=>{b.disabled=false;b.classList.remove('correct','wrong')});document.getElementById('feedback').textContent='';}
